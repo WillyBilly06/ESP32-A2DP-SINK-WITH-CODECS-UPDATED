@@ -578,6 +578,7 @@ inline DSPProcessor::DSPProcessor()
     , m_analysisDecimCount(0)
     , m_analysisAccum(0.0f)
     , m_volume(127)
+    , m_volumeGain(1.0f)
     , m_bassCompensationDB(0.0f)
 {
 }
