@@ -27,7 +27,7 @@ The `main` branch is designed for internal RAM operation on common ESP32-WROOM b
 
 ## Releases
 
-- [Current: firmware 1.0.4 / ESP-IDF 6.1](https://github.com/WillyBilly06/ESP32-A2DP-SINK-WITH-CODECS-UPDATED/releases/tag/v1.0.4-idf6.1)
+- [Current: firmware 1.0.5 / ESP-IDF 6.1](https://github.com/WillyBilly06/ESP32-A2DP-SINK-WITH-CODECS-UPDATED/releases/tag/v1.0.5-idf6.1)
 - [Legacy: firmware 1.0.3 / ESP-IDF 5.5.2](https://github.com/WillyBilly06/ESP32-A2DP-SINK-WITH-CODECS-UPDATED/releases/tag/v1.0.3-idf5.5.2)
 
 Each release provides a USB flash bundle, raw/encrypted OTA images, checksums and source at its tag. The legacy release preserves the original main branch. The 6.1 release includes the Bluetooth name, status synchronization and OTA fixes described in [the validation record](docs/ESP_IDF_6_1_MIGRATION.md).
