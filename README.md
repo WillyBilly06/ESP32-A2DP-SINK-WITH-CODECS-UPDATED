@@ -65,7 +65,7 @@ Espressif's controller, FreeRTOS, hardware drivers, storage and cryptographic pr
 | Area | Bluedroid releases (v1.0.x) | `main` branch |
 |---|---|---|
 | Bluetooth host | Patched ESP-IDF Bluedroid | Independent C host over HCI/VHCI |
-| ESP-IDF | 5.5.2 (v1.0.3) or 6.1 (v1.0.4) | 6.1 |
+| ESP-IDF | 5.5.2 (v1.0.3) or 6.1 (v1.0.5) | 6.1 |
 | Application | `bt_audio_sink/` | `native_bt/esp32_probe/` |
 | Codecs | SBC, AAC, aptX, aptX HD, aptX LL, LDAC, Opus | Same set plus LHDC V5 |
 | Highest sample rate | 96 kHz (LDAC) | 192 kHz (LHDC V5) |
@@ -75,9 +75,9 @@ Espressif's controller, FreeRTOS, hardware drivers, storage and cryptographic pr
 
 Released Bluedroid firmware:
 
-- [Firmware 1.0.4 / ESP-IDF 6.1](https://github.com/WillyBilly06/ESP32-A2DP-SINK-WITH-CODECS-UPDATED/releases/tag/v1.0.4-idf6.1)
+- [Firmware 1.0.5 / ESP-IDF 6.1](https://github.com/WillyBilly06/ESP32-A2DP-SINK-WITH-CODECS-UPDATED/releases/tag/v1.0.5-idf6.1)
 - [Firmware 1.0.3 / ESP-IDF 5.5.2](https://github.com/WillyBilly06/ESP32-A2DP-SINK-WITH-CODECS-UPDATED/releases/tag/v1.0.3-idf5.5.2)
-- [Bluedroid README and build instructions](https://github.com/WillyBilly06/ESP32-A2DP-SINK-WITH-CODECS-UPDATED/blob/v1.0.4-idf6.1/README.md)
+- [Bluedroid README and build instructions](https://github.com/WillyBilly06/ESP32-A2DP-SINK-WITH-CODECS-UPDATED/blob/v1.0.5-idf6.1/README.md)
 
 Other branches:
 
